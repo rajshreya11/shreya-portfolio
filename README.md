@@ -1,5 +1,7 @@
 # Shreya Raj · Software Developer
 
+**[Live portfolio](https://shreya-raj-portfolio-zeta.vercel.app/)** · [Recruiter view](https://shreya-raj-portfolio-zeta.vercel.app/recruiter)
+
 I build Java backend services and full-stack applications with Angular, ASP.NET Core and SQL. This portfolio follows a request from the interface through APIs and business logic to storage.
 
 [Résumé](public/Shreya_Raj_Resume.pdf) · [GitHub](https://github.com/rajshreya11) · [LinkedIn](https://www.linkedin.com/in/shreya-raj-4a0627212) · [Email](mailto:rajshreya2810@gmail.com)
@@ -75,7 +77,7 @@ node tests/viewports.mjs
 
 ## Deploy and maintain
 
-Import the repository into Vercel with the Next.js preset, repository root, Node 24 and production branch `main`. Keep the framework defaults for the output directory. The build reads Vercel’s production URL automatically. To use a custom domain, set `SITE_URL` to its public HTTPS origin before building.
+Vercel deploys pushes to `main` from the repository root with the Next.js preset and Node 24. The build reads Vercel’s production URL automatically. To use a custom domain, set `SITE_URL` to its public HTTPS origin before building.
 
 - Edit professional information and contact links in `app/data.ts`. Check the introduction and availability copy in `app/page.tsx`.
 - Replace `public/Shreya_Raj_Resume.pdf` only with a reviewed public copy.
